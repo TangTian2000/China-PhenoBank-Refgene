@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "Please cite this software using the Zenodo DOI for the version you used."
+type: software
+title: "China PhenoBank-Refgene analysis and visualization code for four-omics quality control"
+authors:
+  - family-names: Tang
+    given-names: Tian
+    affiliation: "Human Phenome Institute and the State Key Laboratory of Genetics and Development of Complex Phenotypes, Fudan University, Shanghai, China"
+version: "1.0.0"
+license: MIT
+abstract: >-
+  Analysis and plotting scripts for quality control of four omics datasets
+  in China PhenoBank-Refgene. The software covers reference materials in
+  Figure 2b–e, whole-genome sequencing in Figure 3 and Supplementary Figure S1,
+  whole-genome bisulfite sequencing in Figure 4, whole-blood RNA sequencing
+  in Figure 5 and plasma extracellular RNA sequencing in Figure 6.
+  Small synthetic examples, input specifications and numerical checks are included.
+  Study data and external reference databases are excluded. See VALIDATION.md
+  for the scope of study and synthetic checks.
+keywords:
+  - China PhenoBank-Refgene
+  - quality control
+  - whole-genome sequencing
+  - whole-genome bisulfite sequencing
+  - whole-blood RNA sequencing
+  - extracellular RNA sequencing
+  - Quartet reference materials
